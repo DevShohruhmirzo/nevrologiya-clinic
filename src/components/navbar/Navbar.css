@@ -1,0 +1,129 @@
+.navbar{
+    width: 100%;
+    height: 100vh;
+    background:url("https://adambaev.uz/wp-content/uploads/neurolog1-1024x570.jpg") no-repeat center/cover ;
+
+}
+.nav{
+    width: 100%;
+    height: 100px;
+    background: rgba(30, 143, 255, 0.217);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  
+}
+.name{
+    font-size: 40px;
+}
+
+.btn{
+    width: 250px;
+    height: 50px;
+    font-weight: bold;
+    border-radius: 30px;
+    font-size: 23px;
+    background: rgba(255, 255, 255, 0.416);
+    border: 2px solid white;
+}
+.btn:hover{
+    width: 260px;
+}
+.div{
+    width: 800px;
+    border: none;
+    background: rgba(30, 143, 255, 0.179);
+    margin: 170px auto;   
+    border-radius: 10px;
+    line-height: 50px;
+}
+.sharh{
+    font-size: 35px;
+}
+.blue{
+    width: 150px;
+    height: 40px;
+    font-size: 22px;
+    background: rgb(22, 22, 82);
+    color: white;
+    margin: 10px 0px 40px 0px;
+    border-radius: 5px;
+    border: none;
+}
+.blue:hover{
+    background: dodgerblue;
+}
+.select{
+    width: 50px;
+    height: 25px;
+    border: none;
+    outline: none;
+}
+
+@media screen and (max-width:850px) {
+  
+    .div{
+        width: 600px;
+        margin: 70px auto;   
+      
+    }
+    .sharh{
+        font-size: 33px;
+    }
+    .navbar{
+        height: 80vh;
+    }
+}
+@media screen and (max-width:600px) {
+    .name{
+        font-size: 30px;
+    }
+    
+    .btn{
+        font-size: 20px;
+        width: 200px;
+        height: 45px;
+    }
+    .div{
+        width: 450px;
+        margin: 70px auto;   
+      
+    }
+    .sharh{
+        font-size: 25px;
+    }
+    .navbar{
+        height: 70vh;
+    }
+   
+}
+@media screen and (max-width:450px) {
+    .name{
+        font-size: 20px;
+    }
+    
+    .btn{
+        font-size: 17px;
+        width: 170px;
+        height: 45px;
+    }
+    .div{
+        width: 330px;
+        margin: 70px auto; 
+        line-height: 35px;  
+      
+    }
+    .sharh{
+        font-size: 20px;
+    }
+    
+}
+
+
+
+
+
+
+
+
+

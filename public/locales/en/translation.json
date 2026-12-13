@@ -1,0 +1,53 @@
+{
+    "l": "en",
+    "nav":{
+        "name": "Neurologist"
+    },
+    "div":{
+        "sharh": "Andrology Visit us in the most modern treatment center.",
+        "blue": "about us"
+    },
+    "footer":{
+        "gree": "Register",
+        "gree1": "Map location"
+    },
+    "block1":{
+        "text": "Name",
+        "email": "Email",
+        "number": "telephone",
+        "date": "date",
+        "texts": "messages",
+        "submit": "send"
+        
+    },
+    "map__top":{
+        "toll": "Our andrological hospital has doctors in this field",
+        "and": "Andrology"
+    },
+    "doktor":{
+        "torr": "Neurologist",
+        "torr1": "Cardiologist",
+        "torr2": "Urologist",
+        "torr3": "Dentist",
+        "torr4": "Therapist",
+        "torr5": "Gynecologist",
+        "torr6": "Ophthalmologist"
+    },
+    "class":{
+        "coek": "Total number of beds",
+        "coek1": "Number of occupied beds",
+        "coek2": "Number of available beds"
+    },
+    "top__card":{
+        "cart__w": "Andrology"
+    },
+    "top__card2":{
+        "opl": "Payment method"
+    },
+    "top__card1":{
+        "opl1": "Newsletter subscription"
+    },
+    "footer__bottom":{
+        "www": "2020 - 2023 Andrology"
+    }
+}

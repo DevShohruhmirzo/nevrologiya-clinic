@@ -1,0 +1,53 @@
+{
+    "l": "en",
+    "nav":{
+        "name": "Nevropatolog"
+    },
+    "div":{
+        "sharh": "Andrologiya Bizni eng zamonaviy davolash markaziga tashrif buyuring.",
+        "blue": "Biz haqimizda"
+    },
+    "footer":{
+        "gree": "Roʻyxatdan oʻtish",
+        "gree1": "Xaritadagi joylashuv"
+    },
+    "block1":{
+        "text": "Ism",
+        "email": "Elektron pochta",
+        "number": "telefon",
+        "date": "sana",
+        "texts": "xabarlar",
+        "submit": "yuborish"
+        
+    },
+    "map__top":{
+        "toll": "Andrologik shifoxonamizda bu sohada shifokorlar faoliyat yuritmoqda",
+        "and": "Andrologiya"
+    },
+    "doktor":{
+        "torr": "Nevrolog",
+        "torr1": "Kardiolog",
+        "torr2": "Urolog",
+        "torr3": "Tish shifokori",
+        "torr4": "Terapevt",
+        "torr5": "Ginekolog",
+        "torr6": "Oftalmolog"
+    },
+    "class":{
+        "coek": "O'rinlar umumiy soni",
+        "coek1": "Ishg'ol qilingan yotoqlar soni",
+        "coek2": "Mavjud yotoqlar soni"
+    },
+    "top__card":{
+        "cart__w": "Andrologiya"
+    },
+    "top__card2":{
+        "opl": "To'lov usuli"
+    },
+    "top__card1":{
+        "opl1": "Axborot byulleteniga obuna"
+    },
+    "footer__bottom":{
+        "www": "2020 - 2023 Andrologiya"
+    }
+}
