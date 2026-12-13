@@ -2,6 +2,9 @@
 
 Multilingual (UZ / RU / EN) medical clinic website built with React and i18next.
 
+🔗 **Live demo:** [nevrologiya-clinic.vercel.app](https://nevrologiya-clinic.vercel.app)
+
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![i18next](https://img.shields.io/badge/i18next-26A69A?style=flat-square&logo=i18next&logoColor=white)
 
 ## ✨ Features
